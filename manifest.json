@@ -1,0 +1,27 @@
+{
+   "background": {
+      "service_worker": "service_worker.js"
+   },
+   "commands": {
+      "hide_pointer": {
+         "description": "Hide Pointer"
+      },
+      "reload": {
+         "description": "Reload Extension"
+      }
+   },
+   "content_scripts": [ {
+      "js": [ "mouse_hider.js" ],
+      "matches": [ "<all_urls>" ]
+   } ],
+   "description": "Hides your mouse when idle over videos.",
+   "icons": {
+      "128": "images/icon_128.png",
+      "16": "images/icon_16.png",
+      "32": "images/icon_32.png",
+      "48": "images/icon_48.png"
+   },
+   "manifest_version": 3,
+   "name": "Video Mouse Hider (Fixed)",
+   "version": "1.0.2"
+}
